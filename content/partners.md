@@ -71,18 +71,6 @@ sections:
       # Section background color (CSS class)
       css_class: "bg-gray-100 dark:bg-gray-900"
 
-  - block: cta-image-paragraph
-    id: aboutus
-    content:
-      items:
-        - title: About us
-          text: At katalytic IT, we have over 30 years of experience in information technology. Reliability, traceability and modularity are key elements of our company philosophy.<br/><br/>
-                Starting with VAX and AIX systems, we have come all the way through Windows and Linux to Docker and Kubernetes. Whether it's Fortran scripts for calculating crystal structures or a Python notebook for data analysis, we've been there.<br/><br/>
-                katalytic IT is based in southern Denmark. We look forward to answering your questions in English or German.<br/><br/>
-                Let’s build the future of your IT together.
-          feature_icon: check
-          image: field-1.webp
-
 
 
 
