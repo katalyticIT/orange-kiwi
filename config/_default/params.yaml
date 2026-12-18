@@ -13,30 +13,28 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   identity:
     # Site name - shown in navbar, footer, copyright, and browser title by default
-    name: "Beacon"
+    name: "katalytic IT"
     # Legal entity for copyright notices (defaults to name if not set)
     organization: ""
     # Schema.org type for structured data
     type: organization # person | organization | local_business
     # Short tagline displayed on your site
-    tagline: "The customer feedback platform for product teams."
+    tagline: "Bring your IT into the Kubernetes era."
     # Site meta description for search engines and social sharing
-    description: "Beacon captures customer feedback from every channel — Slack,
-      email, support, in-app — and uses AI to surface what matters. Turn customer
-      noise into your roadmap."
+    description: "Today's applications run in containers, and Kubernetes is the platform for scalable and secure operations. Just as a catalyst speeds up a reaction, “katalytic IT” accelerates your digital transformation."
     # Social accounts (used for meta tags like Twitter Cards)
-    social:
-      twitter: "GoOwnable" # Twitter/X handle for Twitter Cards (without @)
-      # Site-wide social links (rendered in footer, etc.)
-      links:
-        - icon: brands/x
-          url: https://x.com/GoOwnable
-        - icon: brands/github
-          url: https://github.com/HugoBlox/kit
-        - icon: brands/discord
-          url: https://discord.gg/z8wNYzb
-        - icon: brands/linkedin
-          url: https://linkedin.com/company/example
+#    social:
+#      twitter: "GoOwnable" # Twitter/X handle for Twitter Cards (without @)
+#      # Site-wide social links (rendered in footer, etc.)
+#      links:
+#        - icon: brands/x
+#          url: https://x.com/GoOwnable
+#        - icon: brands/github
+#          url: https://github.com/HugoBlox/kit
+#        - icon: brands/discord
+#          url: https://discord.gg/z8wNYzb
+#        - icon: brands/linkedin
+#          url: https://linkedin.com/company/example
 
   # ────────────────────────────────────────────────────────────────────────────
   # THEME
@@ -121,15 +119,15 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   footer:
     # Footer style variant
-    style: columns # minimal | columns | centered
-    show_logo: true
+    style: minimal # minimal | columns | centered
+    show_logo: false
     show_title: true
     show_tagline: true
     # Override footer title (defaults to identity.name)
     title: ""
     language_switcher: true
     # Show social icons from identity.social.links
-    show_social: true
+    show_social: false
     # Custom footer text (HTML supported)
     text: ""
 
